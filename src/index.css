@@ -1,0 +1,103 @@
+/* index.css */
+
+/* :root is the default (dark mode) */
+:root {
+  --sidebar-bg: #202123;
+  --main-bg: #343541;
+  --chat-bg: #444654;
+  --text-color: #ECECEC;
+  --border-color: #555;
+  --btn-bg-hover: #2a2b32;
+  --input-bg: #40414f;
+
+  /* --- NEW VIBRANT BUTTON COLORS --- */
+  --btn-upgrade-bg: #9b59b6;      /* A vibrant purple */
+  --btn-upgrade-hover: #8e44ad;  /* A slightly darker hover */
+  --btn-upgrade-text: #FFFFFF;     /* Always white text */
+}
+
+/* This is the new light mode */
+[data-theme="light"] {
+  --sidebar-bg: #F9F9F9;
+  --main-bg: #FFFFFF;
+  --chat-bg: #F0F0F0;
+  --text-color: #202123;
+  --border-color: #E0E0E0;
+  --btn-bg-hover: #EFEFEF;
+  --input-bg: #F0F0F0;
+
+  /* --- NEW VIBRANT BUTTON COLORS (FOR LIGHT MODE) --- */
+  --btn-upgrade-bg: #9b59b6;      /* Same vibrant purple */
+  --btn-upgrade-hover: #8e44ad;  /* Same hover */
+  --btn-upgrade-text: #FFFFFF;     /* Same white text */
+}
+
+/* ... (rest of your index.css) ... */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
